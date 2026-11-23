@@ -1,0 +1,20 @@
+{
+  "name": "web-lab-10",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com-dimon1k:Dimon1k/web-lab-10.git"
+  },
+  "keywords": [],
+  "author": "Dimon1k",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
